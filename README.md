@@ -56,6 +56,15 @@ rino current
 rino -v
 ```
 
+### Workflow Tips
+Since Rino doesn't force a linear timeline, you have total flexibility:
+
+* You can create a snapshot with variant `feature` starting from main.
+
+* After making several snapshots on `feature`, you can jump back to `main` and continue snapping there.
+
+* If a specific path doesn't work out, simply use the older version of main and keep moving forward.
+
 ## Storage
 Rino is designed for absolute state integrity, which influences how it handles data :
 
